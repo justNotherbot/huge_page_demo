@@ -38,7 +38,7 @@ void HugePagePool::Warmup() noexcept {
     return;
   }
 
-  for(std::size_t i = 0; i < cnt_potential_; ++i) {
+  for(std::size_t i = 0; i < cnt_potential_; i += kPageSize) {
     begin_ptr_[i] = (std::byte)0;
   }
   cnt_allocated_ = cnt_potential_;

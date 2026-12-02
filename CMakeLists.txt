@@ -17,17 +17,15 @@ add_compile_options(
     -march=native
     -g
 )
-add_executable(mmap_buckets src/mmap_buckets.cpp src/hugepage_stack_pool.cpp)
-add_executable(mmap_tree src/mmap_tree.cpp src/hugepage_stack_pool.cpp)
 
-target_include_directories(mmap_buckets PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/libs/set_map)
-target_include_directories(mmap_tree PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/libs/set_map)
+#add_subdirectory(tests)
+add_executable(hugetlb_bench src/hugetlb_bench.cpp src/hugepage_stack_pool.cpp)
+
+target_include_directories(hugetlb_bench PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/libs/set_map)
 
 if(CMAKE_BUILD_TYPE STREQUAL "Release")
-    target_compile_options(mmap_buckets PRIVATE -flto)
-    target_compile_options(mmap_tree PRIVATE -flto)
-    target_link_options(mmap_buckets PRIVATE -flto)
-    target_link_options(mmap_tree PRIVATE -flto)
+    target_compile_options(hugetlb_bench PRIVATE -flto)
+    target_link_options(hugetlb_bench PRIVATE -flto)
 endif()
 
 message(STATUS "Build type: ${CMAKE_BUILD_TYPE}")
