@@ -2,6 +2,7 @@
 #include "stl_adapter.hpp"
 
 #include <cstdio>
+#include <unistd.h>
 
 #include <chrono>
 #include <random>
@@ -106,16 +107,19 @@ const char* sequential_measurement_names[] = {"total time"};
 int main(int argc, const char* argv[]) {
   static_assert(kAttempts != 0);
 
+  pid_t pid = getpid();
+  printf("PID is %d\n", pid);
+
   using test_set_type = std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>;
   using test_object_type = TreeTest<test_set_type>;
   {
     mmap_test::BenchmarkRunner<test_object_type, 2, 2> 
-      runner{"std::set", &set_measurement_names, kAttemptDelaySec};
+      runner{"std::set", &set_measurement_names, kAttemptDelaySec, 3};
   }
   using test_sequential_type = SequentialTest;
   {
     mmap_test::BenchmarkRunner<SequentialTest, 1, 2>
-      runner{"sequential", &sequential_measurement_names, kAttemptDelaySec};
+      runner{"sequential", &sequential_measurement_names, kAttemptDelaySec, 3};
   }
   return ret_val;
 }

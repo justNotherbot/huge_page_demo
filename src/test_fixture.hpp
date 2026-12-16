@@ -240,11 +240,10 @@ class BenchmarkRunner {
 
   using fixture_type = typename Fixture::Rebind<TestObject, DataManagerHandle, CntMeasurements, TDevice, RandomGenerator>::other;
 
-  template<bool UseHugePages>
-  void RunBenchmark(DataManager* manager, unsigned char delay_sec) {
+  void RunBenchmark(DataManager* manager, unsigned char delay_sec, bool use_huge) {
     for(std::size_t i = 0; i < CntRuns; ++i) {
       fixture_type fixture{DataManagerHandle{manager}};
-      fixture.Init(UseHugePages);
+      fixture.Init(use_huge);
       fixture.Run();
       fixture.Destroy();
       if(i + 1 < CntRuns) {
@@ -254,9 +253,14 @@ class BenchmarkRunner {
   }
 public:
   BenchmarkRunner(const char* name, const char* (*names)[CntMeasurements], 
-    unsigned char delay_sec) : bench_name_{name}, names_{names} {
-    RunBenchmark<true>(&manager_hugepage_, delay_sec);
-    RunBenchmark<false>(&manager_regular_, delay_sec);
+    unsigned char delay_sec, unsigned char mask) : 
+    bench_name_{name}, names_{names} {
+    if(mask & 1) {
+      RunBenchmark(&manager_hugepage_, delay_sec, false);
+    }
+    if(mask & 2) {
+      RunBenchmark(&manager_regular_, delay_sec, true);
+    }
   }
 
   ~BenchmarkRunner() {
