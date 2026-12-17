@@ -1,14 +1,14 @@
-#include "hugepage_stack_pool.hpp"
+#include "paged_arena.hpp"
 
 #include <sys/mman.h>
 
 namespace mmap_test {
 
-std::size_t HugePagePool::HeapSize() const noexcept {
+std::size_t PagedArena::HeapSize() const noexcept {
   return cnt_allocated_;
 }
 
-void HugePagePool::Init(bool use_hugepages, std::size_t cnt_pages) noexcept {
+void PagedArena::Init(bool use_hugepages, std::size_t cnt_pages) noexcept {
   std::size_t cnt_bytes_requested = cnt_pages * kPageSize;
   void* ptr = mmap(nullptr, cnt_pages * kPageSize, PROT_READ | PROT_WRITE, 
     MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
@@ -29,11 +29,11 @@ void HugePagePool::Init(bool use_hugepages, std::size_t cnt_pages) noexcept {
   init_error_ = InitError::kSuccess;
 }
 
-HugePagePool::InitError HugePagePool::GetInitError() const noexcept {
+PagedArena::InitError PagedArena::GetInitError() const noexcept {
   return init_error_;
 }
 
-void HugePagePool::Warmup() noexcept {
+void PagedArena::Warmup() noexcept {
   if(init_error_ != InitError::kSuccess) {
     return;
   }
@@ -44,7 +44,7 @@ void HugePagePool::Warmup() noexcept {
   cnt_allocated_ = cnt_potential_;
 }
 
-void* HugePagePool::Request(std::size_t cnt_bytes) noexcept {
+void* PagedArena::Request(std::size_t cnt_bytes) noexcept {
   if(cnt_allocated_ != cnt_potential_ || 
     begin_ptr_ == nullptr || curr_ptr_ == nullptr) {
     return nullptr;
@@ -61,7 +61,11 @@ void* HugePagePool::Request(std::size_t cnt_bytes) noexcept {
   return ret;
 }
 
-void HugePagePool::Destroy() noexcept {
+void PagedArena::Reset() noexcept {
+  curr_ptr_ = begin_ptr_;
+}
+
+void PagedArena::Destroy() noexcept {
   munmap(begin_ptr_, cnt_potential_);
 }
 } // namespace mmap_test

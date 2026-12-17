@@ -21,8 +21,9 @@ public:
   using value_type = typename ImplType::value_type;
   using node_type = typename ImplType::node_type;
   using compare_type = typename ImplType::compare_type;
-  using allocator_type = typename ImplType::actual_allocator_type;
+  using allocator_type = typename ImplType::allocator_type;
 private:
+  using actual_allocator_type = typename ImplType::actual_allocator_type;
   tree_wrapper_t<ImplType> tree_;
 public:
   template<typename Node, typename Value>
@@ -88,13 +89,13 @@ public:
     swap(t_a.tree_, t_b.tree_);
   }
 
-  allocator_type get_allocator() const noexcept {
+  actual_allocator_type get_allocator() const noexcept {
     return tree_.allocator;
   }
 
   size_type max_size() const noexcept {
     return 
-      std::allocator_traits<allocator_type>::max_size(tree_.allocator) / 
+      std::allocator_traits<actual_allocator_type>::max_size(tree_.allocator) / 
         sizeof(node_type);
   }
 
@@ -116,14 +117,14 @@ public:
   template<typename Alloc>
   Tree(const compare_type& comparator, Alloc&& allocator) {
     tree_.comparator = comparator;
-    tree_.allocator = allocator_type(std::forward<Alloc>(allocator));
+    tree_.allocator = actual_allocator_type(std::forward<Alloc>(allocator));
   }
 
   template<typename InIter, typename Sentinel, typename Alloc>
   Tree(InIter lt, Sentinel&& rt, 
     const compare_type& comparator, Alloc&& allocator) {
     tree_.comparator = comparator;
-    tree_.allocator = allocator_type(std::forward<Alloc>(allocator));
+    tree_.allocator = actual_allocator_type(std::forward<Alloc>(allocator));
     insert(lt, rt);
   }
 
@@ -131,7 +132,7 @@ public:
   Tree(const std::initializer_list<value_type>& il, 
     const compare_type& comparator, Alloc&& allocator) {
     tree_.comparator = comparator;
-    tree_.allocator = allocator_type(std::forward<Alloc>(allocator));
+    tree_.allocator = actual_allocator_type(std::forward<Alloc>(allocator));
     insert(il.begin(), il.end());
   }
 
