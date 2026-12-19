@@ -1,0 +1,3 @@
+[submodule "libs/set_map"]
+	path = libs/set_map
+	url = https://github.com/justNotherbot/assoc_structs

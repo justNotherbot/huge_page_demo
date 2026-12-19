@@ -1,0 +1,79 @@
+name,iterations,real_time,cpu_time,time_unit,bytes_per_second,items_per_second,label,error_occurred,error_message,"DTLB_LOAD_MISSES:WALK_COMPLETED:u"
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::false_type>/UnorderedSetInsertBench/8192",2010,349878,349913,ns,,,,,,0.0119403
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::false_type>/UnorderedSetInsertBench/16384",923,766755,766764,ns,,,,,,0.152763
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::false_type>/UnorderedSetInsertBench/65536",188,3.61784e+06,3.61724e+06,ns,,,,,,1.21809
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::false_type>/UnorderedSetInsertBench/262144",45,1.59755e+07,1.59727e+07,ns,,,,,,6073.64
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::false_type>/UnorderedSetInsertBench/524288",19,3.85586e+07,3.85522e+07,ns,,,,,,362374
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::true_type>/UnorderedSetInsertBench/8192",1997,349003,349021,ns,,,,,,0.0010015
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::true_type>/UnorderedSetInsertBench/16384",955,736379,736352,ns,,,,,,0.00209424
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::true_type>/UnorderedSetInsertBench/65536",207,3.41732e+06,3.4166e+06,ns,,,,,,0.521739
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::true_type>/UnorderedSetInsertBench/262144",49,1.42908e+07,1.4288e+07,ns,,,,,,0.0408163
+"UnorderedSetFixture<std::unordered_set<int, std::hash<int>, std::equal_to<int>, mmap_test::AllocAdapter<int>>, std::true_type>/UnorderedSetInsertBench/524288",23,2.89547e+07,2.89494e+07,ns,,,,,,0
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetInsertBench/8192",881,761356,761366,ns,,,,,,0.045403
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetInsertBench/16384",388,1.78954e+06,1.78943e+06,ns,,,,,,0.0850515
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetInsertBench/65536",72,9.85383e+06,9.85164e+06,ns,,,,,,76.1806
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetInsertBench/262144",14,5.02179e+07,5.02088e+07,ns,,,,,,235022
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetInsertBench/1048576",2,3.53867e+08,3.53798e+08,ns,,,,,,4.818e+06
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetInsertBench/4194304",1,2.39365e+09,2.39312e+09,ns,,,,,,3.39347e+07
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetInsertBench/8388608",1,5.7464e+09,5.74512e+09,ns,,,,,,8.04872e+07
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetInsertBench/8192",960,734996,735016,ns,,,,,,0.0375
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetInsertBench/16384",415,1.67893e+06,1.67878e+06,ns,,,,,,0.106024
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetInsertBench/65536",78,8.87309e+06,8.87162e+06,ns,,,,,,0.115385
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetInsertBench/262144",16,4.38269e+07,4.38187e+07,ns,,,,,,0.25
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetInsertBench/1048576",2,2.89595e+08,2.89535e+08,ns,,,,,,1
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetInsertBench/4194304",1,1.98532e+09,1.98483e+09,ns,,,,,,6232
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetInsertBench/8388608",1,4.77826e+09,4.7772e+09,ns,,,,,,10728
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetInsertBench/8192",940,734438,734409,ns,,,,,,0.0478723
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetInsertBench/16384",412,1.68349e+06,1.68333e+06,ns,,,,,,0.245146
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetInsertBench/65536",74,9.2361e+06,9.23448e+06,ns,,,,,,2.48649
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetInsertBench/262144",15,4.68521e+07,4.68431e+07,ns,,,,,,108847
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetInsertBench/1048576",2,3.07044e+08,3.06968e+08,ns,,,,,,3.74188e+06
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetInsertBench/4194304",1,2.15766e+09,2.15713e+09,ns,,,,,,2.869e+07
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetInsertBench/8388608",1,5.24073e+09,5.23967e+09,ns,,,,,,6.96729e+07
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/8192",968,721704,721714,ns,,,,,,0.018595
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/16384",430,1.63672e+06,1.63655e+06,ns,,,,,,0.0976744
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/65536",82,8.56721e+06,8.56577e+06,ns,,,,,,0.109756
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/262144",16,4.28456e+07,4.28382e+07,ns,,,,,,0.625
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/1048576",3,2.59142e+08,2.59092e+08,ns,,,,,,0.666667
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/4194304",1,1.773e+09,1.77261e+09,ns,,,,,,50
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/8388608",1,4.33211e+09,4.33115e+09,ns,,,,,,62
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetEqualRangeBench/8192",1005,697351,697259,ns,,,,,,0.202985
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetEqualRangeBench/16384",389,1.78533e+06,1.78507e+06,ns,,,,,,0.352185
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetEqualRangeBench/65536",71,9.74587e+06,9.74403e+06,ns,,,,,,8.15493
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetEqualRangeBench/262144",10,5.41621e+07,5.41514e+07,ns,,,,,,573006
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetEqualRangeBench/1048576",2,4.69987e+08,4.69899e+08,ns,,,,,,6.81542e+06
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetEqualRangeBench/4194304",1,2.91665e+09,2.91604e+09,ns,,,,,,4.0076e+07
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::false_type>/SetEqualRangeBench/8388608",1,6.73018e+09,6.72877e+09,ns,,,,,,9.1252e+07
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetEqualRangeBench/8192",1069,656749,656679,ns,,,,,,0.0196445
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetEqualRangeBench/16384",423,1.63763e+06,1.63742e+06,ns,,,,,,0.0543735
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetEqualRangeBench/65536",78,8.86665e+06,8.8649e+06,ns,,,,,,0.179487
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetEqualRangeBench/262144",16,4.52538e+07,4.52451e+07,ns,,,,,,3.4375
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetEqualRangeBench/1048576",2,3.7986e+08,3.79787e+08,ns,,,,,,2.5
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetEqualRangeBench/4194304",1,2.38858e+09,2.38808e+09,ns,,,,,,5
+"SetFixture<std::set<int, std::less<int>, mmap_test::AllocAdapter<int>>, std::true_type>/SetEqualRangeBench/8388608",1,5.50382e+09,5.50271e+09,ns,,,,,,62
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetEqualRangeBench/8192",682,1.02575e+06,1.02559e+06,ns,,,,,,0.00146628
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetEqualRangeBench/16384",285,2.44582e+06,2.44542e+06,ns,,,,,,0.0631579
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetEqualRangeBench/65536",54,1.27837e+07,1.27812e+07,ns,,,,,,3.88889
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetEqualRangeBench/262144",9,6.49547e+07,6.49406e+07,ns,,,,,,340818
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetEqualRangeBench/1048576",2,4.84828e+08,4.84725e+08,ns,,,,,,6.07552e+06
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetEqualRangeBench/4194304",1,3.23138e+09,3.23072e+09,ns,,,,,,3.7497e+07
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::false_type>/SetEqualRangeBench/8388608",1,7.60825e+09,7.60666e+09,ns,,,,,,8.63718e+07
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/8192",685,1.00777e+06,1.00763e+06,ns,,,,,,0.0262774
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/16384",291,2.39337e+06,2.39299e+06,ns,,,,,,0.0859107
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/65536",56,1.25159e+07,1.2513e+07,ns,,,,,,0.517857
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/262144",11,6.29163e+07,6.29039e+07,ns,,,,,,0.636364
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/1048576",2,4.75196e+08,4.75084e+08,ns,,,,,,46.5
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/4194304",1,2.6146e+09,2.61383e+09,ns,,,,,,162
+"SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/8388608",1,6.1975e+09,6.19612e+09,ns,,,,,,2252
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::false_type>/BucketTraversal/32768/8192",1756,396527,396488,ns,,,,,,0.0495444
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::false_type>/BucketTraversal/65536/8192",886,783589,783489,ns,,,,,,0.00790068
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::false_type>/BucketTraversal/262144/8192",216,3.2071e+06,3.20642e+06,ns,,,,,,0.398148
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::false_type>/BucketTraversal/1048576/8192",42,1.61482e+07,1.61448e+07,ns,,,,,,4.09524
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::false_type>/BucketTraversal/4194304/8192",10,6.77368e+07,6.77204e+07,ns,,,,,,31.1
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::false_type>/BucketTraversal/8388608/8192",5,1.35108e+08,1.35073e+08,ns,,,,,,100.6
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::true_type>/BucketTraversal/32768/8192",1744,396015,395976,ns,,,,,,0.0286697
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::true_type>/BucketTraversal/65536/8192",884,791577,791471,ns,,,,,,0.0565611
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::true_type>/BucketTraversal/262144/8192",172,4.07219e+06,4.07139e+06,ns,,,,,,0.238372
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::true_type>/BucketTraversal/1048576/8192",43,1.62736e+07,1.62699e+07,ns,,,,,,2.02326
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::true_type>/BucketTraversal/4194304/8192",11,6.59145e+07,6.59024e+07,ns,,,,,,4.81818
+"VectorFixture<std::vector<int, mmap_test::AllocAdapter<int>>, std::true_type>/BucketTraversal/8388608/8192",5,1.44058e+08,1.44028e+08,ns,,,,,,10.8
