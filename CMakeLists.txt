@@ -20,7 +20,7 @@ add_compile_options(
 
 add_library(allocator_lib src/paged_arena.cpp)
 
-add_executable(hugetlb_bench bench/bench.cpp)
+add_executable(hugetlb_bench bench/bench.cpp bench/bench_base.cpp)
 
 target_include_directories(hugetlb_bench PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/libs/set_map)
 target_include_directories(hugetlb_bench PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/)
