@@ -1,6 +1,4 @@
-Will allocate memory
-This process has pid 489339
-Press enter to continue: name,iterations,real_time,cpu_time,time_unit,bytes_per_second,items_per_second,label,error_occurred,error_message,"DTLB_LOAD_MISSES:WALK_COMPLETED:u"
+name,iterations,real_time,cpu_time,time_unit,bytes_per_second,items_per_second,label,error_occurred,error_message,"DTLB_LOAD_MISSES:WALK_COMPLETED:u"
 "SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/65536",80,8.55728e+06,8.56306e+06,ns,,,,,,0.075
 "SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetInsertBench/8388608",1,4.47386e+09,4.47652e+09,ns,,,,,,2612
 "SetFixture<my_stl::Set<int, std::less<int>, mmap_test::AllocAdapter<int>, trees::avl_tag_t>, std::true_type>/SetEqualRangeBench/4194304",1,2.50942e+09,2.51085e+09,ns,,,,,,15
